@@ -1,15 +1,14 @@
 
 
-export function Button() {
+export function Button(props) {
 
-    let thingy = Math.floor(Math.random()* 30) + 1;
-    function handleClick() {
-        
-    }
+    //props.value
+    
+    
 
     return (
-        <button onClick={handleClick}>
-            <p>{thingy}</p>
+        <button style={{backgroundColor: props.color}}>
+            <p>{props.text}</p>
         </button>
     )
 }

@@ -7,11 +7,13 @@ import { Button } from './button'
 import { MultiButton } from './multiButtons'
 
 function App() {
-  const [count, setCount] = useState(0)
+  {/* const [count, setCount] = useState(0) */}
+
+    
 
   return (
     <>
-      <MultiButton />
+      <MultiButton{ ...Button } />
     </>
   )
 }
