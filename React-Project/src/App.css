@@ -3,3 +3,7 @@ body {
   flex-direction: column;
   align-items: center;
 }
+
+button {
+  background-color: green;
+}
