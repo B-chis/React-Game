@@ -3,8 +3,8 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import { Button } from './button'
-import { MultiButton } from './multiButtons'
+import { Button } from './Components/button'
+import { MultiButton } from './Components/multiButtons'
 
 function App() {
   {/* const [count, setCount] = useState(0) */}
