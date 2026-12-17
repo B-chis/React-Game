@@ -5,24 +5,24 @@ export function MultiButton() {
 
     return (
         <>
-        
-            <Button number={thingy} color={"purple"} />
-            <Button number={thingy} color={"green"} />
-            <Button number={thingy} color={"blue"} />
-            <Button number={thingy} color={"red"} />
-            <Button number={thingy} color={"purple"} />
-            <Button number={thingy} color={"green"} />
-            <Button number={thingy} color={"blue"} />
-            <Button number={thingy} color={"red"} />
-            <Button number={thingy} color={"purple"} />
-            <Button number={thingy} color={"green"} />
-            <Button number={thingy} color={"blue"} />
-            <Button number={thingy} color={"red"} />
-            <Button number={thingy} color={"purple"} />
-            <Button number={thingy} color={"green"} />
-            <Button number={thingy} color={"blue"} />
-            <Button number={thingy} color={"red"} />
-        
+            <div className='buttonGrid'>
+                <Button number={thingy} color={"purple"} />
+                <Button number={thingy} color={"green"} />
+                <Button number={thingy} color={"blue"} />
+                <Button number={thingy} color={"red"} />
+                <Button number={thingy} color={"purple"} />
+                <Button number={thingy} color={"green"} />
+                <Button number={thingy} color={"blue"} />
+                <Button number={thingy} color={"red"} />
+                <Button number={thingy} color={"purple"} />
+                <Button number={thingy} color={"green"} />
+                <Button number={thingy} color={"blue"} />
+                <Button number={thingy} color={"red"} />
+                <Button number={thingy} color={"purple"} />
+                <Button number={thingy} color={"green"} />
+                <Button number={thingy} color={"blue"} />
+                <Button number={thingy} color={"red"} />
+            </div>
         </>
     )
 }

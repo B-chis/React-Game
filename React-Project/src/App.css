@@ -6,4 +6,26 @@ body {
 
 button {
   background-color: green;
+  height: 100px;
+  width: 100px;
+}
+
+.buttonGrid {
+  margin-top: 35%;
+  display: box;
+  margin: 0%;
+  width: 38%;
+  height: 38%;
+  grid-template-columns: repeat(4, 1fr);
+ margin-left: 10%;
+  justify-content: center;
+  text-align: center;
+  float: center;
+  
+  padding: 20%;
+  gap:0%;
+  row-gap: 0%;
+  column-gap: 0%;
+  
+
 }

@@ -12,7 +12,7 @@ export function Button(props) {
     let thingy = Math.floor(Math.random()* 30) + 1;
 
     return (
-          <button style={{backgroundColor: props.color}}>
+          <button>
             <p>{thingy}</p>
         </button>
     )
