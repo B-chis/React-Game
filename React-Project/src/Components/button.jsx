@@ -2,18 +2,24 @@
 import { useState } from 'react';
 
 export function Button(props) {
-   {/* const [isClicked, setIsClicked] = useState(0);
-    //props.value
+   let thingy = Math.floor(Math.random()* 30) + 1;
+   let clicks = 0;
+
+    const clicked = (e) => {
+        if (clicks = 1) {
+            e.target.textContent = thingy;
+
+    }   else if(clicks = 2) {
+            e.target.textContent = thingy;
+    }   else if(clicks = 3) {
+        clicks = 0;
+    }
+    }
     
-    const handleClick = () => {
-        setIsClicked(clicks + 1);
-    };
-*/}
-    let thingy = Math.floor(Math.random()* 30) + 1;
 
     return (
-          <button>
-            <p>{thingy}</p>
+          <button onClick={(e) => clicked(e)}>
+            <p>hello</p>
         </button>
     )
 }
