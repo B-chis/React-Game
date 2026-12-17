@@ -13,8 +13,11 @@ function App() {
 
   return (
     <>
+    <div className='container'>
+
+    </div>
     <h1>hello</h1>
-      <MultiButton{ ...Button } />
+      <MultiButton/>
     </>
   )
 }
