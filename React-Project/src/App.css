@@ -43,3 +43,9 @@ button:hover {
 
 }
 
+.equation {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+
+}

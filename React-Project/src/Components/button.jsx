@@ -1,5 +1,5 @@
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 
 
 export function Button(props) {
@@ -20,28 +20,24 @@ export function Button(props) {
         e.target.textContent = thingy.current;
         setFlat(true);
     } else if (clicked === 3) {
-        e.target.textContent = "hello";
+        e.target.textContent = "x";
         setFlat(false);
     }
    };
         
+//    useEffect(() => {
+//     bttnChange(flat);
+//    }, [flat, bttnChange]);
+
+   
    
 
     return (
+            
           <button onClick={clicks} className={flat ? 'flat-b' : 'button'}>
             <p>hello</p>
+            
         </button>
+        
     )
 }
-
-{/* => {
-            function setIsClicked() {
-                if( isClicked === 1) {
-                setIsClicked(true);
-                } else if (isClicked === 2) {
-
-                } else if (isClicked === 3) {
-                setIsClicked(false);
-                }
-             }
-         } */}

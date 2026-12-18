@@ -6,6 +6,7 @@ import './App.css'
 import { Button } from './Components/button'
 import { MultiButton } from './Components/multiButtons'
 
+
 function App() {
   {/* const [count, setCount] = useState(0) */}
 
@@ -21,10 +22,11 @@ function App() {
     <section>
       
     </section>
+    <section>
     <div className='buttonGrid'>
       <MultiButton/>
     </div>
-    
+    </section>
     </>
   )
 }
