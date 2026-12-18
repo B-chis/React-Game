@@ -17,7 +17,7 @@ export function Button(props) {
         e.target.textContent = thingy.current;
         setFlat(false);
     } else if (clicked === 2) {
-        e.target.textContent += "worked";
+        e.target.textContent = thingy.current;
         setFlat(true);
     } else if (clicked === 3) {
         e.target.textContent = "hello";
