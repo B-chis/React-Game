@@ -1,28 +1,27 @@
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
+
 
 export function Button(props) {
-   let thingy = Math.floor(Math.random()* 30) + 1;
-   const [clicks, setClicks] = useState(0);
+console.log("heyyyy");
+    const initalThingy = Math.floor(Math.random()* 30) + 1;
+   const thingy = useRef(initalThingy);
+   const [numOfClicks, setNumOfClicks] = useState(0);
+   
 
-   const clicked = () => {
-    setClicks((prevClicks) => prevClicks + 1);
-            if(clickNumber > 2) {
-        
-        const change = () => {
-                if (clicks === 0 ) {
-                    return e.target.textcontent = "hello";
-                } else if (clicks === 1) {
-                    return e.target.textcontent = {thingy};
-                } else if (clicks === 2) {
-                    return e.target.textcontent = {thingy} + "works";
-                } else if (clicks === 3) {
-                    return 
-                }
-                
-            }
-        };
+   const clicks = (e) => {
+    const clicked = (numOfClicks % 3) + 1;
+    setNumOfClicks(clicked);
+
+    if (clicked === 1) {
+        e.target.textContent = thingy.current;
+    } else if (clicked === 2) {
+        e.target.textContent += "worked";
+    } else if (clicked === 3) {
+        e.target.textContent = "hello";
     }
+   };
+        
    
 //     const clicked = (e) => {
 //         if (clicked = 1) {
@@ -37,11 +36,11 @@ export function Button(props) {
 
 
     return (
-          <button onClick={(clicked)}>
-            <p>{change}</p>
+          <button onClick={clicks}>
+            <p>hello</p>
         </button>
     )
-
+}
 
 {/* => {
             function setIsClicked() {
