@@ -3,10 +3,10 @@ import { useState, useRef } from 'react';
 
 
 export function Button(props) {
-console.log("heyyyy");
     const initalThingy = Math.floor(Math.random()* 30) + 1;
-   const thingy = useRef(initalThingy);
-   const [numOfClicks, setNumOfClicks] = useState(0);
+    const thingy = useRef(initalThingy);
+    const [numOfClicks, setNumOfClicks] = useState(0);
+    const [flat, setFlat] = useState(false);
    
 
    const clicks = (e) => {
@@ -15,28 +15,20 @@ console.log("heyyyy");
 
     if (clicked === 1) {
         e.target.textContent = thingy.current;
+        setFlat(false);
     } else if (clicked === 2) {
         e.target.textContent += "worked";
+        setFlat(true);
     } else if (clicked === 3) {
         e.target.textContent = "hello";
+        setFlat(false);
     }
    };
         
    
-//     const clicked = (e) => {
-//         if (clicked = 1) {
-//             e.target.textcontent = thingy;
-//         } else if (clicked = 2) {
-//             e.target.textcontent = "nah";        
-//          }else if (clicked = 3) {
-//             clicked = 0;
-//         }
-//     }
-// }}
-
 
     return (
-          <button onClick={clicks}>
+          <button onClick={clicks} className={flat ? 'flat-b' : 'button'}>
             <p>hello</p>
         </button>
     )
