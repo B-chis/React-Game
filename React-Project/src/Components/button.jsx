@@ -6,25 +6,20 @@ export function Button(props) {
    const [clicks, setClicks] = useState(0);
 
    const clicked = () => {
-    setClicks((prevClicks) => {
-        const clickNumber = prevClicks + 1;
+    setClicks((prevClicks) => prevClicks + 1);
             if(clickNumber > 2) {
-                return clicks = 0;
-            } else {
-                return clickNumber;
-            } } )
-        };
         
         const change = () => {
-            switch(clicks) {
-                case 0:
-                    return "hello (Defalut)";
-                case 1:
+                if (clicks === 0 ) {
+                    return e.target.textcontent = "hello";
+                } else if (clicks === 1) {
                     return e.target.textcontent = {thingy};
-                case 2:
+                } else if (clicks === 2) {
                     return e.target.textcontent = {thingy} + "works";
-                default: 
-                    return "hello";
+                } else if (clicks === 3) {
+                    return 
+                }
+                
             }
         };
     }
