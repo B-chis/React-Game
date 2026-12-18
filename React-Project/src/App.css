@@ -11,18 +11,19 @@ button {
 }
 
 .buttonGrid {
-  margin-top: 35%;
-  display: box;
-  margin: 0%;
+  margin-top: 50%;
+  display: grid;
+  margin: auto;
   width: 38%;
   height: 38%;
   grid-template-columns: repeat(4, 1fr);
- margin-left: 10%;
+  place-items: center;
+  
   justify-content: center;
   text-align: center;
   float: center;
-  
-  padding: 20%;
+  position: center;
+  padding: 0%;
   gap:0%;
   row-gap: 0%;
   column-gap: 0%;

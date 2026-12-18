@@ -1,5 +1,7 @@
 import { Button } from './button'
 
+
+
 export function MultiButton() {
     let thingy = Math.floor(Math.random()* 30) + 1;
 
@@ -25,12 +27,11 @@ export function MultiButton() {
     
     return (
         <>
-            <div className='buttonGrid'>
-                 <div className='buttonGrid'>
+            <div className="buttonGrid">
                     {buttons.map((b, i) => (
-                    <p>{b}</p>
+                    <p className='buttonGrid'>{b}</p>
                 ))}
-                    </div>
+                    
             </div>
         </>
     )

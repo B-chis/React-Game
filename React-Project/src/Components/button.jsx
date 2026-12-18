@@ -3,16 +3,22 @@ import { useState } from 'react';
 
 export function Button(props) {
    let thingy = Math.floor(Math.random()* 30) + 1;
-   let clicks = 0;
+   const [clicks, setClicks] = useState(0);
 
-    const clicked = (e) => {
-        if (clicks = 1) {
+
+    const clicked = () => {
+        if (clicks === 1) {
+            
             e.target.textContent = thingy;
 
-    }   else if(clicks = 2) {
-            e.target.textContent = thingy;
-    }   else if(clicks = 3) {
-        clicks = 0;
+    }   else if(clicks === 2) {
+          
+            e.target.textContent = "nah";
+
+    }   else if(clicks === 3) {
+            setClicks(0);
+            
+            
     }
     }
     
