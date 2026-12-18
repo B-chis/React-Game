@@ -14,10 +14,10 @@ export function Button(props) {
     setNumOfClicks(clicked);
 
     if (clicked === 1) {
-        e.target.textContent = thingy.current;
+        e.target.textContent = parseInt(thingy.current);
         setFlat(false);
     } else if (clicked === 2) {
-        e.target.textContent = thingy.current;
+        e.target.textContent = parseInt(thingy.current);
         setFlat(true);
     } else if (clicked === 3) {
         e.target.textContent = "x";
