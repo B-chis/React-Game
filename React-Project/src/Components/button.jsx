@@ -35,7 +35,7 @@ export function Button(props) {
     return (
             
           <button onClick={clicks} className={flat ? 'flat-b' : 'button'}>
-            <p>hello</p>
+            <p>x</p>
             
         </button>
         
