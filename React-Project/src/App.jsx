@@ -7,6 +7,7 @@ import { Button } from './Components/button'
 import { MultiButton } from './Components/multiButtons'
 
 
+
 function App() {
   {/* const [count, setCount] = useState(0) */}
 
@@ -23,7 +24,9 @@ function App() {
       <label>Find the numbers to the target sum below </label>
       <br></br>
       <input type="text"></input>
+      
     </section>
+   
     <section>
     <div className='buttonGrid'>
       <MultiButton/>
