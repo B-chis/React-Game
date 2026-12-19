@@ -20,7 +20,7 @@ function App() {
     </div>
     <h1>Math Equation Game</h1>
     <section>
-      <label>What are the values </label>
+      <label>Find the numbers to the target sum below </label>
       <br></br>
       <input type="text"></input>
     </section>
