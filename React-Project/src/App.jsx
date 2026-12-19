@@ -18,9 +18,9 @@ function App() {
     <div className='container'>
 
     </div>
-    <h1>hello</h1>
+    <h1>Math Equation Game</h1>
     <section>
-      
+      <label>What are the values </label>
     </section>
     <section>
     <div className='buttonGrid'>

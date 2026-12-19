@@ -24,7 +24,16 @@ export function Button(props) {
         setFlat(false);
     }
    };
-        
+
+//    const eqRef = useRef(null);
+//         const add = (e) => {
+//             if (e.target.classList.contains('flat-b')) {
+//                 const numbers = e.target.value;
+//                 if (eqRef.current) {
+//                     eqRef.current.value += numbers;
+//                 }
+//             }
+//         };
 //    useEffect(() => {
 //     bttnChange(flat);
 //    }, [flat, bttnChange]);
@@ -36,6 +45,7 @@ export function Button(props) {
             
           <button onClick={clicks} className={flat ? 'flat-b' : 'button'}>
             <p>x</p>
+            {/* <Equation value={eqRef} /> */}
             
         </button>
         
