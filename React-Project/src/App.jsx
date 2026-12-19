@@ -21,6 +21,8 @@ function App() {
     <h1>Math Equation Game</h1>
     <section>
       <label>What are the values </label>
+      <br></br>
+      <input type="text"></input>
     </section>
     <section>
     <div className='buttonGrid'>
